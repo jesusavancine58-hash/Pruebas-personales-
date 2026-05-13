@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para alguien especial</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg,#fff8dc,#ffeaa7,#fff5e1);
+      overflow:hidden;
+      position:relative;
+    }gut 
+
+    /* FLORES */
+    .flor{
+      position:absolute;
+      font-size:90px;
+      animation: flotar 4s infinite ease-in-out;
+    }
+
+    .f1{
+      top:20px;
+      left:20px;
+    }
+
+    .f2{
+      top:30px;
+      right:30px;
+      animation-delay:1s;
+    }
+
+    .f3{
+      bottom:20px;
+      left:40px;
+      animation-delay:2s;
+    }
+
+    .f4{
+      bottom:20px;
+      right:40px;
+      animation-delay:3s;
+    }
+
+    @keyframes flotar{
+      0%{
+        transform:translateY(0px);
+      }
+
+      50%{
+        transform:translateY(-15px);
+      }
+
+      100%{
+        transform:translateY(0px);
+      }
+    }
+
+    /* TARJETA */
+    .contenedor{
+      width:90%;
+      max-width:900px;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(8px);
+      border-radius:35px;
+      padding:50px;
+      text-align:center;
+      box-shadow:0 10px 35px rgba(0,0,0,0.15);
+      border:4px solid #ffd54f;
+      position:relative;
+      z-index:2;
+    }
+
+    h1{
+      font-size:55px;
+      color:#f4a300;
+      margin-bottom:25px;
+      text-shadow:2px 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .decoracion{
+      font-size:35px;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:22px;
+      color:#555;
+      line-height:1.8;
+      margin-bottom:25px;
+    }
+
+    .frase{
+      background: linear-gradient(90deg,#fff3b0,#ffe082);
+      padding:30px;
+      border-radius:25px;
+      margin:35px 0;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    .frase h2{
+      color:#ff9800;
+      font-size:32px;
+      font-style:italic;
+    }
+
+    button{
+      margin-top:20px;
+      padding:18px 40px;
+      border:none;
+      border-radius:50px;
+      background: linear-gradient(90deg,#fbc02d,#ff9800);
+      color:white;
+      font-size:24px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    button:hover{
+      transform:scale(1.08);
+    }
+
+    .final{
+      margin-top:35px;
+      font-size:20px;
+      color:#777;
+      font-style:italic;
+    }
+
+    /* CORAZONES */
+    .corazon{
+      position:absolute;
+      color:#ffd54f;
+      font-size:25px;
+      animation: subir 6s linear infinite;
+    }
+
+    @keyframes subir{
+      0%{
+        transform:translateY(100vh);
+        opacity:0;
+      }
+
+      20%{
+        opacity:1;
+      }
+
+      100%{
+        transform:translateY(-120vh);
+        opacity:0;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- FLORES -->
+  <div class="flor f1">🌻</div>
+  <div class="flor f2">🌼</div>
+  <div class="flor f3">🌻</div>
+  <div class="flor f4">🌼</div>
+
+  <!-- CORAZONES -->
+  <div class="corazon" style="left:10%;">💛</div>
+  <div class="corazon" style="left:30%; animation-delay:2s;">✨</div>
+  <div class="corazon" style="left:50%; animation-delay:4s;">💛</div>
+  <div class="corazon" style="left:70%; animation-delay:1s;">✨</div>
+  <div class="corazon" style="left:90%; animation-delay:3s;">💛</div>
+
+  <!-- CONTENIDO -->
+  <div class="contenedor">
+
+    <div class="decoracion">
+      🌻 ✨ 🌼 ✨ 🌻
+    </div>
+
+    <h1>Para alguien muy especial 💛</h1>
+
+    <p>
+      No eres cualquiera. Eres de esas personas que inspiran sin darse cuenta,
+      que luchan incluso cuando el cansancio pesa y que siguen adelante con
+      valentía aunque la vida no siempre sea fácil.
+    </p>
+
+    <p>
+      Admiro mucho la mujer trabajadora y echada para adelante que eres.
+      Cada esfuerzo que haces, cada meta que persigues y cada día que decides
+      no rendirte habla de la fuerza tan increíble que llevas dentro.
+    </p>
+
+    <div class="frase">
+      <h2>
+        “Sigue brillando, porque incluso en tus días difíciles
+        sigues siendo una persona admirable.” ✨
+      </h2>
+    </div>
+
+    <p>
+      Quiero que recuerdes algo: vas mucho más lejos de lo que imaginas.
+      No dejes que los momentos duros te hagan olvidar lo fuerte,
+      inteligente y valiosa que eres. Todo lo bueno que sueñas puede llegar,
+      porque tienes el corazón y la disciplina para lograrlo.
+    </p>
+
+    <button>
+      Nunca te rindas 🌻
+    </button>
+
+    <div class="final">
+      Hecho con cariño para una persona increíble 💛
+    </div>
+
+  </div>
+
+</body>
+</html>
